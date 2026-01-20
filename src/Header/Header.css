@@ -1,0 +1,48 @@
+.custom-navbar {
+  background-color: rgb(126, 159, 96) !important;
+}
+
+.custom-navbar .nav-link,
+.custom-navbar .navbar-text {
+  color: rgb(237, 228, 228) !important;
+}
+
+.brand-with-stars {
+  color: gold !important;
+  border-bottom: 3px double goldenrod;
+  padding-bottom: 2px;
+  font-weight: bold;
+  font-size: 1.5rem;
+}
+
+.brand-with-stars .stars {
+  margin-left: 10px;
+  color: gold;
+  font-size: 1.2rem;
+  vertical-align: middle;
+}
+.search-input {
+  background-color: black;
+  color: white;
+  border: 1px solid #0d6efd;
+}
+
+.search-btn {
+  background-color: #0d6efd;
+  color: white;
+  border: none;
+}
+
+.search-btn:hover {
+  background-color: #084298;
+}
+.Nav {
+  text-decoration: none;
+  color: rgb(251, 248, 248);
+  margin-right: 20px; /* espace entre les liens */
+  font-weight: bold;
+}
+
+.Nav:last-child {
+  margin-right: 0; /* pas de marge sur le dernier lien */
+}
